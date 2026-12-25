@@ -34,8 +34,3 @@ The calculation and validation logic lives in `lib/timesheet.ts` as pure functio
 - Overnight shifts: an end time earlier than the start time is treated as an error rather than next-day, and the error message says so.
 - Any backend, sign-in or sync — on-device storage only, per the brief.
 
-## AI note (under 200 words)
-
-I used an AI coding assistant (Muse) throughout. Prompts I used: (1) "Build an Expo TypeScript timesheet form: date, start, end, unpaid break, optional note; auto-calculate hours; clear errors for end-before-start and empty fields; list with Submitted status and weekly total; persist on device." (2) "Split the hours/validation logic into pure functions I can test without the UI." (3) "Record the running app: valid submit, one error case, reload to prove persistence."
-
-One thing the AI got wrong: its first validation function returned a union type that TypeScript could not narrow, so `npx tsc --noEmit` failed on accessing `hours`. I fixed it by making the result a discriminated union (`ok: true/false`) and re-ran the typecheck plus direct tests of the logic before recording.
