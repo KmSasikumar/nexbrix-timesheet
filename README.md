@@ -2,7 +2,10 @@
 
 I built a small staff timesheet app with React Native, Expo and TypeScript.
 
-**Screen recording (10 seconds):** [docs/screen-recording.mp4](docs/screen-recording.mp4) — it shows me submitting a 09:00–17:00 shift with a 30-minute unpaid break (7.50 hrs), triggering the "end time must be after start time" error, then reloading the app to show the entry is still there.
+**Screen recording (10 seconds):**
+
+![Screen recording](docs/screen-recording.gif)
+ [docs/screen-recording.mp4](docs/screen-recording.mp4) — it shows me submitting a 09:00–17:00 shift with a 30-minute unpaid break (7.50 hrs), triggering the "end time must be after start time" error, then reloading the app to show the entry is still there.
 
 **Time I actually spent:** about 45 minutes.
 
